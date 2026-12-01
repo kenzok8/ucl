@@ -2,6 +2,13 @@
 User visible changes for the UCL data compression library
 =======================================================================
 
+Changes in 1.04.3 (1 Dec 2026)
+  * Maintenance release: version bump from 1.04.2 to 1.04.3.
+  * CI: update actions/checkout from v6.0.2 to v7.0.1.
+  * No code changes: the ACC conformance test fix from 1.04.2 is unchanged
+    and re-verified with a clean -Wall -Wextra build under both -std=gnu89
+    and the default (gnu17) compiler flags.
+
 Changes in 1.04.2 (21 Nov 2026)
   * Fix the ACC conformance test on modern compilers: the sign-bit checks
     in acc_chk.ch shifted 1 into the sign bit of a signed type, which is
