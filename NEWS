@@ -2,6 +2,14 @@
 User visible changes for the UCL data compression library
 =======================================================================
 
+Changes in 1.04.4 (1 Jan 2027)
+  * Maintenance release: version bump from 1.04.3 to 1.04.4.
+  * CI: pin runners to ubuntu-26.04 (was ubuntu-latest), add least-privilege
+    permissions (contents: read), and enable -Wextra for the clang job
+    (verified warning-free locally, matching the gcc job).
+  * No code changes: re-verified with clean -Wall -Wextra builds under
+    gcc (default std and -std=gnu2x) and clang.
+
 Changes in 1.04.3 (1 Dec 2026)
   * Maintenance release: version bump from 1.04.2 to 1.04.3.
   * CI: update actions/checkout from v6.0.2 to v7.0.1.

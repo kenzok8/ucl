@@ -13,10 +13,13 @@ on:
 # CI skips autoreconf and uses the bundled configure directly to validate C
 # compilation on modern GCC/Clang and key OpenWrt cross-compile targets.
 
+permissions:
+  contents: read
+
 jobs:
   build-linux:
     name: Linux (${{ matrix.compiler }})
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       matrix:
         compiler: [gcc, clang]
@@ -26,7 +29,7 @@ jobs:
             cflags: -std=gnu89 -Wall -Wextra -Wno-unused-function
           - compiler: clang
             cc: clang
-            cflags: -std=gnu89 -Wall -Wno-unused-function
+            cflags: -std=gnu89 -Wall -Wextra -Wno-unused-function
     steps:
       - uses: actions/checkout@v7.0.1
 
@@ -58,7 +61,7 @@ jobs:
 
   build-cross-arm:
     name: Cross-compile (arm-linux-gnueabihf)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7.0.1
 
@@ -83,7 +86,7 @@ jobs:
   # mipsel port). mipsel coverage continues via the OpenWrt SDK builds.
   build-cross-aarch64:
     name: Cross-compile (aarch64-linux-gnu)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7.0.1
 

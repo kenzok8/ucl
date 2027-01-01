@@ -37,9 +37,9 @@
 #ifndef __UCLCONF_H_INCLUDED
 #define __UCLCONF_H_INCLUDED
 
-#define UCL_VERSION             0x010403L
-#define UCL_VERSION_STRING      "1.04.3"
-#define UCL_VERSION_DATE        "Dec 1 2026"
+#define UCL_VERSION             0x010404L
+#define UCL_VERSION_STRING      "1.04.4"
+#define UCL_VERSION_DATE        "Jan 1 2027"
 
 /* internal Autoconf configuration file - only used when building UCL */
 #if defined(UCL_HAVE_CONFIG_H)
